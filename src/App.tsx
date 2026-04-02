@@ -392,7 +392,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <h4 className="text-sm font-bold text-white mb-1">대표 번호</h4>
-                  <p className="text-sm text-white/50 font-light">010-7468-0202</p>
+                  <p className="text-sm text-white/50 font-light">010-4703-9403</p>
                 </div>
               </div>
               <div className="flex items-start gap-6">
