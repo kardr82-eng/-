@@ -1,0 +1,7 @@
+{
+  "name": "제일금속 (Jeil Metal)",
+  "description": "금속 디자인 및 조형 전문 기업 제일금속의 공식 웹사이트. 현대적 감각과 장인 정신이 깃든 금속 예술을 선보입니다.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

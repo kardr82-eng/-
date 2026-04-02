@@ -1,0 +1,95 @@
+{
+  "entities": {
+    "projects": {
+      "title": "Portfolio Projects",
+      "description": "Metal design and sculpture projects for the portfolio.",
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "description": "Project title"
+        },
+        "category": {
+          "type": "string",
+          "enum": ["sculpture", "architecture", "interior"],
+          "description": "Project category"
+        },
+        "imageUrl": {
+          "type": "string",
+          "format": "uri",
+          "description": "Project image URL"
+        },
+        "description": {
+          "type": "string",
+          "description": "Project description"
+        },
+        "year": {
+          "type": "string",
+          "description": "Year of completion"
+        },
+        "order": {
+          "type": "number",
+          "description": "Display order"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Creation timestamp"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Last update timestamp"
+        }
+      },
+      "required": ["title", "category", "imageUrl", "description", "year"]
+    },
+    "users": {
+      "title": "Users",
+      "description": "Application users with roles.",
+      "type": "object",
+      "properties": {
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "User email"
+        },
+        "role": {
+          "type": "string",
+          "enum": ["admin", "user"],
+          "description": "User role"
+        }
+      },
+      "required": ["email", "role"]
+    },
+    "settings": {
+      "title": "Site Settings",
+      "description": "Global site settings like social links.",
+      "type": "object",
+      "properties": {
+        "instagram": {
+          "type": "string",
+          "description": "Instagram profile URL"
+        },
+        "kakao": {
+          "type": "string",
+          "description": "KakaoTalk chat URL"
+        }
+      }
+    }
+  },
+  "firestore": {
+    "/projects/{projectId}": {
+      "schema": "projects",
+      "description": "Portfolio projects collection"
+    },
+    "/users/{userId}": {
+      "schema": "users",
+      "description": "Users collection"
+    },
+    "/settings/{settingId}": {
+      "schema": "settings",
+      "description": "Global settings collection"
+    }
+  }
+}
